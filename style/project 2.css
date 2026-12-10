@@ -1,0 +1,177 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    overflow-x: hidden;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+span {
+    color: blueviolet;
+}
+
+#head {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkslategray;
+}
+
+#top {
+    text-align: center;
+    font-weight: 750;
+    font-size: 50px;
+    color: darkslategray;
+}
+
+#hop {
+    text-align: center;
+    font-weight: 400;
+    color: darkslategray;
+    margin-top: -20px;
+}
+
+.cp {
+    display: inline-block;
+    border: 1px solid blueviolet;
+    padding: 6px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+#sp {
+    color: darkslategray;
+    font-weight: 400;
+}
+
+.brd {
+    font-family: sans-serif;
+    border: 1px solid #E5E1EA;
+    width: 250px;
+    min-height: 290px;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+#tid {
+    font-weight: 400;
+    color: darkslategray;
+    margin-top: -12px;
+    font-size: 17px;
+}
+
+#Ess {
+    font-size: 25px;
+    font-weight: 800;
+    margin-top: -12px;
+}
+
+#fess {
+    margin-top: -12px;
+}
+
+.bdy {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.full {
+    background-color: #F8F5FF;
+    border: 1px solid #E5E1EA;
+    min-height: 600px;
+    padding: 30px;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+#p1, #p2 {
+    margin-top: 50px;
+}
+
+#p3 {
+    margin-top: 30px;
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .full {
+        max-width: 100%;
+        padding: 25px;
+        min-height: auto;
+    }
+
+    #top {
+        font-size: 40px;
+    }
+
+    .bdy {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .full {
+        width: 100%;
+        margin: 10px auto;
+        padding: 20px 15px;
+        min-height: auto;
+    }
+
+    #top {
+        font-size: 30px;
+        margin-top: 35px;
+    }
+
+    #hop {
+        font-size: 14px;
+        margin-top: 0;
+        margin-bottom: 30px;
+    }
+
+    .bdy {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .brd {
+        width: 100%;
+        max-width: 350px;
+        min-height: 260px;
+        text-align: left;
+        padding: 25px;
+    }
+
+    #p1, #p2, #p3 {
+        margin-top: 0;
+    }
+
+    #head {
+        font-size: 22px;
+    }
+
+    .cp {
+        text-align: center;
+    }
+}
